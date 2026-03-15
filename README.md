@@ -10,10 +10,11 @@ Screenshot
 ![Screenshot](img/Screenshot 2026-03-15 200202.png)
 
 Live Demo
+ https://tota80384-bot.github.io/electroo/
 
 View Live Project
 
-(استبدلي الرابط بالرابط اللي هتحطيه بعد رفع المشروع على GitHub Pages أو Netlify/Vercel)
+ https://tota80384-bot.github.io/electroo/
 
 Technologies Used
 
